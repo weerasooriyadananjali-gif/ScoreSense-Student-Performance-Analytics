@@ -1,0 +1,17 @@
+id,name,Mathematics,Statistics,Programming,term
+S001,Nimal Silva,90,78,86,Term 1
+S002,Kamal Perera,62,70,54,Term 1
+S003,Amal Fernando,84,38,70,Term 1
+S004,Sasini Wijesekara,35,44,47,Term 1
+S005,Dinuka Rathnayake,93,68,91,Term 1
+S006,Ishara Jayasinghe,40,39,55,Term 1
+S007,Tharindu Bandara,68,75,76,Term 1
+S008,Nethmi Gunawardena,63,65,78,Term 1
+S001,Nimal Silva,95,85,90,Term 2
+S002,Kamal Perera,70,65,60,Term 2
+S003,Amal Fernando,80,30,75,Term 2
+S004,Sasini Wijesekara,45,50,55,Term 2
+S005,Dinuka Rathnayake,90,70,85,Term 2
+S006,Ishara Jayasinghe,34,48,62,Term 2
+S007,Tharindu Bandara,72,78,74,Term 2
+S008,Nethmi Gunawardena,55,61,88,Term 2
